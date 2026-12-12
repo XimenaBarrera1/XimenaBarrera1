@@ -85,8 +85,8 @@ Final-year Systems Engineering student with a comprehensive profile combining so
   <a href="https://www.linkedin.com/in/ximena-barrera-chavez-395a89411">
     <img src="https://img.shields.io/badge/LinkedIn-Ximena_Barrera-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto: xbch0508@gmail.com">
-    <img src="https://img.shields.io/badge/Email-tu--correo%40ejemplo.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <a href="mailto:xbch0508@gmail.com">
+    <img src="https://img.shields.io/badge/Email-xbch0508%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
