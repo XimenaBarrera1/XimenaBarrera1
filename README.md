@@ -1,6 +1,6 @@
 ### Hi, I'm Ximena Barrera Chávez 👋
 
-Senior **Systems Engineering** student focused on **Backend & Full Stack Development**, **Applied Generative AI**, **Process Automation**, and **Cloud / Network Infrastructure**. I enjoy building scalable software solutions, setting up automated testing & CI pipelines, and turning data into actionable insights.
+Junior **Systems Engineering** student focused on **Backend & Full Stack Development**, **Applied Generative AI**, **Process Automation**, and **Cloud / Network Infrastructure**. I enjoy building scalable software solutions, setting up automated testing & CI pipelines, and turning data into actionable insights.
 
 ---
 
